@@ -1,1 +1,1 @@
-Welcome to the ProcessSpy-public wiki!
+ProcessSpy is an advanced process monitor for system administrators, power users and developers.
